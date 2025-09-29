@@ -1,0 +1,253 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  position: fixed;
+  top: 0; width: 100%;
+  background: #000;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+header .logo {
+  font-family: 'Raleway', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #38b6ff; 
+}
+header nav a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  margin: 0 24px;
+  transition: color 0.2s;
+}
+header nav a:hover,
+header nav a:focus {
+  color: #38b6ff; 
+}
+
+/* Hero */
+.hero {
+  background: none;
+  background: url('matrixpurp.jpg') center center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.hero h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+.btn {
+  padding: 12px 25px;
+  background: #fff;
+  color: #6c63ff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+.btn:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+/* Sections */
+section {
+  padding: 60px 0;
+  transition: background 0.3s;
+}
+h2 {
+  font-family: 'Lobster', cursive;
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: #39FF14;
+  margin-bottom: 30px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Skills */
+.skills-flex {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 120px;
+  margin-top: 30px;
+  flex-wrap: nowrap;
+}
+
+.skills-flex > div {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.skills-heading {
+  font-family: 'Lobster', cursive;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #38b6ff; 
+  margin-bottom: 18px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: none;
+}
+
+/* Education Timeline */
+.timeline {
+  max-width: 600px;
+  margin: auto;
+}
+.timeline-item {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  color: #b57be4; 
+}
+.timeline-item h3 {
+  color: #38b6ff;
+}
+
+/* Projects */
+.projects-grid {
+  display: flex;
+  justify-content: center;
+}
+.project-card {
+  width: 300px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.coming-soon p {
+  font-weight: bold;
+  color: #6c63ff;
+}
+
+/* Contact */
+.contact-list {
+  list-style: none;
+  text-align: center;
+}
+.contact-list li {
+  margin: 10px 0;
+}
+.contact-list a {
+  color: #6c63ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f1f1f1;
+  color: #333;
+}
+
+.about-bg {
+  background: url('aboutmebackground.jpg') center center/cover no-repeat;
+  font-size: 1.35rem;
+  line-height: 1.8;
+  color: #fff;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+
+@media (min-width: 768px) {
+  .about-bg {
+    padding-left: 120px;
+    padding-right: 120px;
+  }
+}
+
+.skills-bg {
+  background: url('aboutmebackground.jpg') center center/cover no-repeat;
+  color: #fff; 
+}
+
+.education-bg {
+  background: url('aboutmebackground.jpg') center center/cover no-repeat;
+  color: #fff; 
+}
+
+.projects-bg {
+  background: url('aboutmebackground.jpg') center center/cover no-repeat;
+  color: #fff; 
+}
+
+.contact-bg {
+  background: url('contact.jpg') center center/cover no-repeat;
+  color: #fff;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+
+.skill-tag {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px dashed #333;
+  border-radius: 22px;
+  background: #fff;
+  color: #b57be4; 
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 10px;
+  font-weight: 500;
+  transition: box-shadow 0.2s;
+}
+
+.skill-tag:hover {
+  box-shadow: 0 2px 12px rgba(181,123,228,0.15);
+}
+
+
+
